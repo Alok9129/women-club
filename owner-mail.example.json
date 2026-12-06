@@ -1,0 +1,5 @@
+﻿{
+  "apiKey": "YOUR_RESEND_API_KEY",
+  "from": "Women Club <owner@your-verified-domain.example>",
+  "baseUrl": "https://your-domain.example"
+}

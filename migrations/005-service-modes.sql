@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS service_details(service_id TEXT PRIMARY KEY REFERENCES services(id),description TEXT NOT NULL DEFAULT '',preparation TEXT NOT NULL DEFAULT '',duration INTEGER NOT NULL DEFAULT 60 CHECK(duration BETWEEN 15 AND 720),home_service INTEGER NOT NULL DEFAULT 1,parlour_visit INTEGER NOT NULL DEFAULT 1,cancellation_hours INTEGER CHECK(cancellation_hours>=0),cancellation_fee INTEGER CHECK(cancellation_fee>=0));
+CREATE TABLE IF NOT EXISTS provider_decisions(id TEXT PRIMARY KEY,actor_id TEXT NOT NULL REFERENCES users(id),kind TEXT NOT NULL,provider_id TEXT NOT NULL,status TEXT NOT NULL,note TEXT NOT NULL DEFAULT '',created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
+UPDATE services SET category=CASE WHEN id LIKE '%bridal%' THEN 'Bridal' WHEN id='hairstyling' THEN 'Hair care' WHEN id='facial-and-skincare' THEN 'Facials & skin' ELSE 'Makeup' END WHERE category='Makeup & beauty';
+INSERT OR IGNORE INTO migrations(version) VALUES(5);

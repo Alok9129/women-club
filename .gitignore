@@ -1,0 +1,17 @@
+﻿.owner-credentials
+server-output.log
+server-error.log
+.owner-account.json
+.owner-mail.json
+node_modules/
+data/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+test-results/
+
+# Regenerable application build
+dist/

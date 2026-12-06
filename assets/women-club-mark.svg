@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Women Club floral mark</title>
+  <circle cx="32" cy="32" r="30" fill="#f4e5e9"/>
+  <g fill="#9e6679">
+    <ellipse cx="32" cy="18" rx="6" ry="11"/>
+    <ellipse cx="32" cy="46" rx="6" ry="11"/>
+    <ellipse cx="18" cy="32" rx="11" ry="6"/>
+    <ellipse cx="46" cy="32" rx="11" ry="6"/>
+    <ellipse cx="22" cy="22" rx="6" ry="10" transform="rotate(-45 22 22)"/>
+    <ellipse cx="42" cy="22" rx="6" ry="10" transform="rotate(45 42 22)"/>
+    <ellipse cx="22" cy="42" rx="6" ry="10" transform="rotate(45 22 42)"/>
+    <ellipse cx="42" cy="42" rx="6" ry="10" transform="rotate(-45 42 42)"/>
+  </g>
+  <circle cx="32" cy="32" r="6" fill="#fffaf6"/>
+  <circle cx="32" cy="32" r="2.5" fill="#643b4e"/>
+</svg>

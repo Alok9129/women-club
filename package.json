@@ -1,0 +1,18 @@
+{
+  "name": "women-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "migrate": "node scripts/migrate.mjs",
+    "check": "node scripts/check.mjs",
+    "check:service-images": "node scripts/check-service-images.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

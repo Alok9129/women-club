@@ -1,0 +1,1085 @@
+{
+  "services": [
+    {
+      "id": "facial",
+      "name": "The glow facial",
+      "category": "Facials & skin",
+      "price": 1299,
+      "time": 60,
+      "tag": "THE SELF-CARE FAVOURITE",
+      "description": "Cleanse, exfoliate, massage & mask. A fresh start for your skin.",
+      "image": "https://images.squarespace-cdn.com/content/v1/647e8b6ab3bd2257ea14cc81/250a7416-eae1-43d1-b7f3-fd0b1dec0418/TSL-9.jpg",
+      "imageAlt": "Relaxing Facial Treatment",
+      "imageCredit": "https://www.theskynlounge.com.au/skin"
+    },
+    {
+      "id": "makeup",
+      "name": "Soft glam makeup",
+      "category": "Makeup",
+      "price": 2499,
+      "time": 90,
+      "tag": "FOR YOUR SPECIAL MOMENTS",
+      "description": "A radiant party look with makeup, hairstyling & draping.",
+      "image": "https://i.pinimg.com/originals/29/7b/30/297b30a758882579516280d92836afba.jpg",
+      "imageAlt": "Brown Skin Natural Makeup Look",
+      "imageCredit": "https://www.pinterest.com/pin/makeup-in-2025--10485011673443499/"
+    },
+    {
+      "id": "pedicure",
+      "name": "Mani-pedi, made lovely",
+      "category": "Nails",
+      "price": 999,
+      "time": 75,
+      "tag": "LITTLE LUXURIES",
+      "description": "Nail shaping, cuticle care, a relaxing massage & polish.",
+      "image": "/assets/images/services/pedicure.jpg",
+      "imageAlt": "A client receiving a professional pedicure at a nail salon.",
+      "imageCredit": "https://www.pexels.com/photo/professional-pedicure-session-at-nail-salon-34930101/"
+    },
+    {
+      "id": "wax",
+      "name": "Smooth skin essentials",
+      "category": "Waxing",
+      "price": 899,
+      "time": 45,
+      "tag": "EVERYDAY ESSENTIALS",
+      "description": "Full arms, full legs & underarms with a soothing finish.",
+      "image": "https://images.squarespace-cdn.com/content/v1/612ccb63db02db59e56d3d4a/20e91ddb-2487-4e02-be1f-758904566ac6/Frau-Waxing-frankfurt.jpg",
+      "imageAlt": "Leg Waxing Treatment",
+      "imageCredit": "https://www.vanitybeauty.de/waxing-in-frankfurt"
+    },
+    {
+      "id": "hair",
+      "name": "Nourish & shine hair spa",
+      "category": "Hair care",
+      "price": 1199,
+      "time": 60,
+      "tag": "GOOD HAIR, GOOD MOOD",
+      "description": "A nourishing hair mask, scalp massage & gentle blow-dry.",
+      "image": "https://cravve-beauty-hair-salon.myshopify.com/cdn/shop/products/Hair_Spa_1.jpg?v=1494412919",
+      "imageAlt": "Hair Spa Treatment Session",
+      "imageCredit": "https://cravve-beauty-hair-salon.myshopify.com/products/hair-spa"
+    },
+    {
+      "id": "bridal",
+      "name": "Your bridal moment",
+      "category": "Bridal",
+      "price": 7999,
+      "time": 180,
+      "tag": "YOUR DAY, YOUR GLOW",
+      "description": "Bridal makeup, occasion hairstyling & outfit draping.",
+      "image": "/assets/images/services/bridal.jpg",
+      "imageAlt": "A bride getting her makeup and hair prepared for her wedding.",
+      "imageCredit": "https://www.pexels.com/photo/bride-being-prepared-by-make-up-artists-14484717/"
+    },
+    {
+      "id": "skin-cleanup",
+      "name": "Express face cleanup",
+      "category": "Facials & skin",
+      "price": 699,
+      "time": 30,
+      "tag": "A QUICK REFRESH",
+      "description": "Face cleansing, gentle exfoliation and a finishing mask.",
+      "image": "/assets/images/services/skin-cleanup.jpg",
+      "imageAlt": "A beauty professional giving a woman a facial treatment.",
+      "imageCredit": "https://www.pexels.com/photo/woman-getting-a-facial-treatment-5128223/"
+    },
+    {
+      "id": "skin-hydration",
+      "name": "Hydrating facial",
+      "category": "Facials & skin",
+      "price": 1499,
+      "time": 60,
+      "tag": "SOFT & REFRESHED",
+      "description": "Face cleansing, massage and a moisture-focused mask.",
+      "image": "https://images.pexels.com/photos/3985323/pexels-photo-3985323.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "imageAlt": "A professional applying a facial mask with a brush",
+      "imageCredit": "https://www.pexels.com/photo/woman-getting-facial-treatment-3985323/"
+    },
+    {
+      "id": "skin-fruit",
+      "name": "Fruit facial",
+      "category": "Facials & skin",
+      "price": 1099,
+      "time": 50,
+      "tag": "A FRESH-FACED RITUAL",
+      "description": "A fruit-based facial with cleansing, massage and mask.",
+      "image": "https://www.lifeberrys.com/img/article/fruit-face-pack-1559067485-lb.jpg",
+      "imageAlt": "Fruit-Infused Facial Treatment",
+      "imageCredit": "https://www.lifeberrys.com/beauty/navratri-special-5-fruit-face-packs-for-garba-nights-15650.html"
+    },
+    {
+      "id": "skin-threading",
+      "name": "Eyebrow & upper-lip threading",
+      "category": "Facials & skin",
+      "price": 199,
+      "time": 20,
+      "tag": "THE FINISHING TOUCH",
+      "description": "Eyebrow shaping and upper-lip hair removal using thread.",
+      "image": "https://cdn1.treatwell.net/images/view/v2.i2219576.w720.h480.xC2FC18CC/",
+      "imageAlt": "Eyebrow Threading Treatment",
+      "imageCredit": "https://www.treatwell.co.uk/place/hema-beauty-salon/"
+    },
+    {
+      "id": "makeup-natural",
+      "name": "Natural everyday makeup",
+      "category": "Makeup",
+      "price": 1499,
+      "time": 45,
+      "tag": "LIGHT & LOVELY",
+      "description": "Light base, subtle eyes, blush and lip colour. Hairstyling excluded.",
+      "image": "https://arazabeauty.com/cdn/shop/files/4_araza_fresh_mineral_cheek_color_shade_blush_6Y4A8738-2_5f9dfcb3-3849-43bc-be1b-93e37e39ec45.jpg?v=1750912607&width=3840",
+      "imageAlt": "Natural Beauty Portrait",
+      "imageCredit": "https://arazabeauty.com/products/fresh-mineral-cheek-color?srsltid=AfmBOorvDqov_zfA6Ip1a3NkiRUHsWerW-kcIkTf3c3pIUD2XSve5Z7X"
+    },
+    {
+      "id": "makeup-evening",
+      "name": "Evening party makeup",
+      "category": "Makeup",
+      "price": 2999,
+      "time": 90,
+      "tag": "A LITTLE EXTRA GLAM",
+      "description": "Defined eyes, complexion makeup and a styled hair finish.",
+      "image": "https://makeup.olready.in/storage/uploads/6366718c34dd1.jpg",
+      "imageAlt": "Elegant Party Look",
+      "imageCredit": "https://makeup.olready.in/profile/mansi-makeup-artist-delhi-ncr-olready"
+    },
+    {
+      "id": "makeup-eyes",
+      "name": "Eye makeup & lashes",
+      "category": "Makeup",
+      "price": 799,
+      "time": 30,
+      "tag": "ALL EYES ON YOU",
+      "description": "Eye shadow, liner, mascara and a pair of strip lashes.",
+      "image": "https://ikrorwxhjqqkjn5p-static.micyjz.com/cloud/lqBpoKnkjmSRklmkpilmjp/false-lashes.jpg",
+      "imageAlt": "False Eyelash Showcase",
+      "imageCredit": "https://www.beferbeauty.com/sq/"
+    },
+    {
+      "id": "makeup-draping",
+      "name": "Saree draping",
+      "category": "Makeup",
+      "price": 499,
+      "time": 30,
+      "tag": "PERFECTLY PLEATED",
+      "description": "Draping and pinning one saree. Bring your saree and accessories.",
+      "image": "https://polkisarees.com/cdn/shop/collections/IMG_2184.jpg?v=1751713771&width=1600",
+      "imageAlt": "Woman Adjusting Pink Saree Pleats",
+      "imageCredit": "https://polkisarees.com/collections/sarees-under-2000"
+    },
+    {
+      "id": "hair-cut",
+      "name": "Haircut & finish",
+      "category": "Hair care",
+      "price": 799,
+      "time": 45,
+      "tag": "A FRESH SHAPE",
+      "description": "Consultation, trim or haircut and a simple blow-dry.",
+      "image": "https://townsquare.media/site/715/files/2025/09/attachment-rs50478_gettyimages-153043805.jpg?q=75&w=3000",
+      "imageAlt": "Salon Haircut Session",
+      "imageCredit": "https://y105fm.com/serenity-couture-new-location-rochester/"
+    },
+    {
+      "id": "hair-blowdry",
+      "name": "Wash & blow-dry",
+      "category": "Hair care",
+      "price": 599,
+      "time": 40,
+      "tag": "SMOOTH & STYLED",
+      "description": "Shampoo, conditioner and blow-dry styling.",
+      "image": "https://www.eleganceethnic.re/ressources/images/coiffeuse-aide-brosse-cheveux-seche_4056_lg.jpg",
+      "imageAlt": "Salon Blow-Dry Session",
+      "imageCredit": "https://www.eleganceethnic.re/coiffure-femmes.php"
+    },
+    {
+      "id": "hair-style",
+      "name": "Curls, braid or bun",
+      "category": "Hair care",
+      "price": 999,
+      "time": 60,
+      "tag": "YOUR OCCASION HAIRSTYLE",
+      "description": "Choose one dry hairstyle. Extensions and accessories excluded.",
+      "image": "https://i.pinimg.com/736x/ba/2f/69/ba2f69c1ea74a2402158a24dae712722.jpg",
+      "imageAlt": "Traditional Low Bun Hairstyle",
+      "imageCredit": "https://in.pinterest.com/pin/hairdo-in-2025--19351473394314631/"
+    },
+    {
+      "id": "hair-roots",
+      "name": "Root colour touch-up",
+      "category": "Hair care",
+      "price": 1499,
+      "time": 90,
+      "tag": "REFRESH YOUR COLOUR",
+      "description": "Colour application to up to 2 cm of roots, wash and finish. Confirm shade and product suitability with your professional.",
+      "image": "https://1.bp.blogspot.com/-MCYhA5YQNAI/XoxO3ciek0I/AAAAAAAAZ_k/ZjBXE5sYCy0bXkF71OT1MuQ1LygeaVfFQCLcBGAsYHQ/s1600/tinta-per-capelli-da-fare-a-casa_aglamorouslifestyle.jpg",
+      "imageAlt": "At‑Home Hair Coloring Application",
+      "imageCredit": "https://www.aglamorouslifestyle.com/2020/04/come-tingere-i-capelli-casa-guida-alle.html"
+    },
+    {
+      "id": "wax-arms",
+      "name": "Full-arm waxing",
+      "category": "Waxing",
+      "price": 399,
+      "time": 25,
+      "tag": "EVERYDAY ESSENTIALS",
+      "description": "Waxing both arms to the shoulders. Underarms excluded.",
+      "image": "https://houseofallurespa.com/wp-content/uploads/2025/01/professional-woman-making-wax-another-woman-arm-min.jpg",
+      "imageAlt": "Arm Waxing Treatment",
+      "imageCredit": "https://houseofallurespa.com/blogs/waxing-abu-dhabi/"
+    },
+    {
+      "id": "wax-legs",
+      "name": "Full-leg waxing",
+      "category": "Waxing",
+      "price": 599,
+      "time": 35,
+      "tag": "SMOOTH FROM TOP TO TOE",
+      "description": "Waxing both legs, including knees. Bikini area excluded.",
+      "image": "https://images.squarespace-cdn.com/content/v1/5ede4980579c023873582cb9/1635658387147-2TKBXTY6W87EHR3DVXMM/woman%2Bwaxing%2Bher%2Bleg.jpg",
+      "imageAlt": "Leg Waxing Demonstration",
+      "imageCredit": "https://customtanz.com/blog/how-to-avoid-an-orange-spray-tan"
+    },
+    {
+      "id": "wax-underarms",
+      "name": "Underarm waxing",
+      "category": "Waxing",
+      "price": 199,
+      "time": 15,
+      "tag": "A QUICK TIDY-UP",
+      "description": "Waxing both underarms with a finishing lotion.",
+      "image": "https://purespadirect.com/cdn/shop/articles/female_client_getting_armpit_wax_depilation_in_aesthetic_cosmetology_clinic_15220.jpg?v=1726819436",
+      "imageAlt": "Underarm Waxing Treatment",
+      "imageCredit": "https://purespadirect.com/blogs/pure-spa-direct-blog/what-should-a-client-know-before-a-waxing-appointment"
+    },
+    {
+      "id": "wax-rollon",
+      "name": "Roll-on wax package",
+      "category": "Waxing",
+      "price": 1199,
+      "time": 60,
+      "tag": "YOUR MONTHLY ROUTINE",
+      "description": "Roll-on waxing for full arms, full legs and underarms.",
+      "image": "https://urbanculture.me/_next/image?q=75&url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fi782vjoc%2Fproduction%2F8a6a1f8011266e4f9ad57be8068fafada9af0d56-1100x707.webp%3Fw%3D1100%26fit%3Dmax%26auto%3Dformat&w=1920",
+      "imageAlt": "Roll-On Waxing Application",
+      "imageCredit": "https://urbanculture.me/blogs/roll-on-wax-complete-guide"
+    },
+    {
+      "id": "wax-body",
+      "name": "Full-body wax package",
+      "category": "Waxing",
+      "price": 1999,
+      "time": 100,
+      "tag": "COMPLETE CARE",
+      "description": "Arms, legs, underarms, back and stomach. Face and intimate areas excluded.",
+      "image": "https://static.glossgenius.com/public/service/e1ec1428e12ea487a58ef2bac8f75e9489d448ae/image/512bb81a6853addce2378f42515cdf4e.jpg",
+      "imageAlt": "Lower Back Waxing Treatment",
+      "imageCredit": "https://amapolawax.glossgenius.com/services"
+    },
+    {
+      "id": "nails-manicure",
+      "name": "Classic manicure",
+      "category": "Nails",
+      "price": 499,
+      "time": 35,
+      "tag": "CARE FOR YOUR HANDS",
+      "description": "Nail shaping, cuticle tidy, hand massage and regular polish.",
+      "image": "https://image.tomonite.com/images/creatives/1df9e6f2-39b9-4baa-a802-c7207fa92e80.png",
+      "imageAlt": "Salon Manicure Session",
+      "imageCredit": "https://tomonite.com/articles/6699"
+    },
+    {
+      "id": "nails-pedicure",
+      "name": "Classic pedicure",
+      "category": "Nails",
+      "price": 599,
+      "time": 45,
+      "tag": "HAPPY FEET",
+      "description": "Foot soak, nail shaping, scrub, massage and regular polish.",
+      "image": "/assets/images/services/nails-pedicure.jpg",
+      "imageAlt": "A beautician providing a relaxing spa pedicure.",
+      "imageCredit": "https://www.pexels.com/photo/pedicure-in-spa-5619449/"
+    },
+    {
+      "id": "nails-gel",
+      "name": "Gel polish",
+      "category": "Nails",
+      "price": 899,
+      "time": 60,
+      "tag": "A GLOSSY FINISH",
+      "description": "Nail preparation and one gel colour on ten fingernails. Removal excluded.",
+      "image": "/assets/images/services/nails-gel.jpg",
+      "imageAlt": "A close-up of colorful nail art on a hand.",
+      "imageCredit": "https://www.pexels.com/photo/detailed-close-up-of-colorful-nail-art-design-37869420/"
+    },
+    {
+      "id": "nails-art",
+      "name": "Minimal nail art",
+      "category": "Nails",
+      "price": 399,
+      "time": 30,
+      "tag": "TINY DETAILS, BIG MOOD",
+      "description": "Simple dots, lines or florals on four accent nails. Base polish excluded.",
+      "image": "https://images.harpersbazaar.co.id/unsafe/0x0/smart/media/body_33eb8a0befb84ed5b4f4a215756212f0.jpg",
+      "imageAlt": "Minimalist Floral Nail Art",
+      "imageCredit": "https://harpersbazaar.co.id/articles/read/3/2023/18623/25-rekomendasi-desain-kuku-minimalis"
+    },
+    {
+      "id": "bridal-trial",
+      "name": "Bridal makeup trial",
+      "category": "Bridal",
+      "price": 1999,
+      "time": 90,
+      "tag": "FIND YOUR WEDDING LOOK",
+      "description": "One makeup look and a hairstyle consultation before the big day.",
+      "image": "/assets/images/services/bridal-trial.jpg",
+      "imageAlt": "A bride having her makeup done before her wedding.",
+      "imageCredit": "https://www.pexels.com/photo/bride-getting-her-makeup-done-for-the-wedding-17499712/"
+    },
+    {
+      "id": "bridal-engagement",
+      "name": "Engagement hair & makeup",
+      "category": "Bridal",
+      "price": 4499,
+      "time": 120,
+      "tag": "YOUR FIRST CELEBRATION",
+      "description": "Occasion makeup, one hairstyle and outfit draping.",
+      "image": "https://image.wedmegood.com/resized/720X/uploads/member/795577/1754679964_YAS_1662.jpg",
+      "imageAlt": "Elegant Bridal Portrait",
+      "imageCredit": "https://www.wedmegood.com/profile/Saba-Makeup-Artist-795577"
+    },
+    {
+      "id": "bridal-reception",
+      "name": "Reception hair & makeup",
+      "category": "Bridal",
+      "price": 5999,
+      "time": 150,
+      "tag": "AN EVENING TO REMEMBER",
+      "description": "Evening makeup, one hairstyle and outfit draping.",
+      "image": "/assets/images/services/bridal-reception.jpg",
+      "imageAlt": "A professional makeup artist applying a reception-ready look.",
+      "imageCredit": "https://www.pexels.com/photo/woman-receives-professional-makeup-application-29588093/"
+    },
+    {
+      "id": "bridal-prep",
+      "name": "Pre-bridal care package",
+      "category": "Bridal",
+      "price": 3999,
+      "time": 210,
+      "tag": "TIME FOR YOURSELF",
+      "description": "Glow facial, nourishing hair spa and classic manicure-pedicure. Wedding makeup and mehndi excluded.",
+      "image": "https://images.pexels.com/photos/8989957/pexels-photo-8989957.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "imageAlt": "A woman applying face cream as part of her pre-event skincare routine",
+      "imageCredit": "https://www.pexels.com/photo/a-woman-applying-a-facial-product-8989957/"
+    },
+    {
+      "id": "mehndi-arabic",
+      "name": "Arabic floral mehndi",
+      "price": 599,
+      "time": 45,
+      "tag": "LIGHT & FLOWING",
+      "description": "Floral trails, leaves & open spaces. Both hands, one side each, to the wrist.",
+      "query": "women Arabic floral mehndi designs",
+      "category": "Mehndi",
+      "image": "https://i.pinimg.com/1200x/f5/92/a2/f592a2b3e4c093a1558879d4c36d686a.jpg",
+      "imageAlt": "Arabic-Style Back Hand Mehndi Design",
+      "imageCredit": "https://in.pinterest.com/pin/most-beautiful-arabic-back-hand-mehndi-designs-collections-in-2023--354517801931652282/"
+    },
+    {
+      "id": "mehndi-mandala",
+      "name": "Simple mandala mehndi",
+      "price": 499,
+      "time": 30,
+      "tag": "A LITTLE FESTIVE DETAIL",
+      "description": "A central mandala with delicate finger details. Both hands, one side each, to the wrist.",
+      "query": "women simple mandala mehndi designs",
+      "category": "Mehndi",
+      "image": "https://i.pinimg.com/474x/4c/79/bb/4c79bbc977c62cc2f7ed945867064cad.jpg",
+      "imageAlt": "Simple Palm Mehndi Design",
+      "imageCredit": "https://www.pinterest.com/pin/211174968060762/"
+    },
+    {
+      "id": "mehndi-traditional",
+      "name": "Traditional full-hand mehndi",
+      "price": 1299,
+      "time": 90,
+      "tag": "PAISLEYS & PRETTY DETAILS",
+      "description": "Paisleys, florals & fine patterned fills. Both hands, front and back, to the wrist.",
+      "query": "women traditional full hand mehndi designs",
+      "category": "Mehndi",
+      "image": "https://i.pinimg.com/736x/7c/69/cb/7c69cbaeaf304679b7b7ba2329c05c45.jpg",
+      "imageAlt": "Intricate Bridal Mehndi Design",
+      "imageCredit": "https://www.pinterest.com/pin/bridal-henna-love-the-paisleyesque-design-in-the-middle--327848047860302624/"
+    },
+    {
+      "id": "mehndi-bridal",
+      "name": "Bridal mehndi",
+      "price": 3499,
+      "time": 180,
+      "tag": "MADE FOR YOUR BIG DAY",
+      "description": "Intricate bridal motifs with personalised initials. Both hands, front and back, to mid-forearm; feet excluded.",
+      "query": "women bridal mehndi designs hands",
+      "category": "Mehndi",
+      "image": "https://www.bookeventz.com/blog/wp-content/uploads/Bridal-Mehendi-design.jpeg",
+      "imageAlt": "Bridal Mehndi Artistry",
+      "imageCredit": "https://www.bookeventz.com/blog/elegant-mehndi-designs"
+    },
+    {
+      "id": "bridal-makeup",
+      "name": "Bridal Makeup",
+      "category": "Bridal",
+      "image": "/assets/images/services/bridal-makeup.jpg",
+      "imageAlt": "An Indian bride wearing traditional jewelry and bridal makeup.",
+      "imageCredit": "https://www.pexels.com/photo/indian-bride-makeup-10954271/"
+    },
+    {
+      "id": "hd-bridal-makeup",
+      "name": "HD Bridal Makeup",
+      "category": "Bridal",
+      "image": "/assets/images/services/hd-bridal-makeup.jpg",
+      "imageAlt": "A bride in traditional clothing with detailed bridal makeup.",
+      "imageCredit": "https://www.pexels.com/photo/portrait-of-bride-in-traditional-clothing-and-with-henna-tattoos-20736188/"
+    },
+    {
+      "id": "airbrush-makeup",
+      "name": "Airbrush Makeup",
+      "category": "Makeup",
+      "image": "/assets/images/services/airbrush-makeup.jpg",
+      "imageAlt": "A makeup artist applying a smooth professional makeup look.",
+      "imageCredit": "https://www.pexels.com/photo/professional-makeup-application-in-a-studio-setting-32117490/"
+    },
+    {
+      "id": "engagement-makeup",
+      "name": "Engagement Makeup",
+      "category": "Makeup",
+      "image": "/assets/images/services/engagement-makeup.jpg",
+      "imageAlt": "A woman getting a polished makeup look for a celebration.",
+      "imageCredit": "https://www.pexels.com/photo/a-woman-with-brown-hair-getting-her-makeup-done-7035185/"
+    },
+    {
+      "id": "party-makeup",
+      "name": "Party Makeup",
+      "category": "Makeup",
+      "image": "/assets/images/services/party-makeup.jpg",
+      "imageAlt": "A woman receiving professional party makeup.",
+      "imageCredit": "https://www.pexels.com/photo/woman-getting-her-makeup-done-7446911/"
+    },
+    {
+      "id": "reception-makeup",
+      "name": "Reception Makeup",
+      "category": "Bridal",
+      "image": "/assets/images/services/reception-makeup.jpg",
+      "imageAlt": "A makeup artist finishing a look with lipstick.",
+      "imageCredit": "https://www.pexels.com/photo/a-makeup-artist-applying-lipstick-on-a-woman-s-lips-6609933/"
+    },
+    {
+      "id": "normal-basic-makeup",
+      "name": "Normal/Basic Makeup",
+      "category": "Makeup",
+      "image": "/assets/images/services/normal-basic-makeup.jpg",
+      "imageAlt": "A makeup artist applying a natural everyday makeup look.",
+      "imageCredit": "https://www.pexels.com/photo/a-woman-applying-makeup-8031804/"
+    },
+    {
+      "id": "touch-up-makeup",
+      "name": "Touch-up Makeup",
+      "category": "Makeup",
+      "image": "/assets/images/services/touch-up-makeup.jpg",
+      "imageAlt": "A makeup artist touching up a client’s look.",
+      "imageCredit": "https://www.pexels.com/photo/an-artist-applying-make-up-on-a-client-s-face-7446910/"
+    },
+    {
+      "id": "eye-makeup",
+      "name": "Eye Makeup",
+      "category": "Makeup",
+      "image": "/assets/images/services/eye-makeup.jpg",
+      "imageAlt": "A makeup artist applying detailed eye makeup.",
+      "imageCredit": "https://www.pexels.com/photo/make-up-artist-applying-make-up-to-her-client-8558242/"
+    },
+    {
+      "id": "hairstyling",
+      "name": "Hairstyling",
+      "category": "Hair care",
+      "image": "/assets/images/services/hairstyling.jpg",
+      "imageAlt": "An elegant bridal updo being prepared at a salon.",
+      "imageCredit": "https://www.pexels.com/photo/bride-getting-ready-with-elegant-hairdo-37472879/"
+    },
+    {
+      "id": "saree-draping",
+      "name": "Saree Draping",
+      "category": "Makeup",
+      "image": "/assets/images/services/saree-draping.jpg",
+      "imageAlt": "Traditional Indian wedding attire and henna details.",
+      "imageCredit": "https://www.pexels.com/photo/traditional-indian-wedding-ritual-with-henna-designs-33180322/"
+    },
+    {
+      "id": "pre-bridal-services",
+      "name": "Pre-bridal Services",
+      "category": "Bridal",
+      "image": "/assets/images/services/pre-bridal-services.jpg",
+      "imageAlt": "A woman enjoying a skincare mask during a pre-bridal routine.",
+      "imageCredit": "https://www.pexels.com/photo/portrait-photo-of-woman-wearing-facial-mask-4672629/"
+    },
+    {
+      "id": "facial-and-skincare",
+      "name": "Facial and Skincare",
+      "category": "Facials & skin",
+      "image": "/assets/images/services/facial-and-skincare.jpg",
+      "imageAlt": "A woman receiving a soothing facial treatment at a spa.",
+      "imageCredit": "https://www.pexels.com/photo/woman-cleaning-face-with-mask-in-spa-center-5240806/"
+    }
+  ],
+  "servicePhotos": {
+    "facial": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/647e8b6ab3bd2257ea14cc81/250a7416-eae1-43d1-b7f3-fd0b1dec0418/TSL-9.jpg",
+        "source": "https://www.theskynlounge.com.au/skin",
+        "alt": "Relaxing Facial Treatment"
+      },
+      {
+        "url": "https://image.jimcdn.com/app/cms/image/transf/dimension%3D1920x400%3Aformat%3Dpng/path/s2d1a5f9ce334fdbd/image/i160d86842a5cacb2/version/1678776411/image.png",
+        "source": "https://www.korea-plaza.com/university-beauty/",
+        "alt": "Facial Massage Therapy"
+      },
+      {
+        "url": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill%2Cw_4000%2Ch_3000%2Cq_90%2Cf_auto/c_fill%2Cw_1920%2Ch_1440%2Cq_90%2Cf_auto/Imagery/Lifestyle%20Photography/Waldorf%20Astoria/D/DXBPDWA/Summer_Glow.jpg",
+        "source": "https://www.hilton.com/es/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/spa/",
+        "alt": "Spa Facial Treatment"
+      }
+    ],
+    "skin-hydration": [
+      {
+        "url": "https://images.pexels.com/photos/3985323/pexels-photo-3985323.jpeg?auto=compress&cs=tinysrgb&w=900",
+        "source": "https://www.pexels.com/photo/woman-getting-facial-treatment-3985323/",
+        "alt": "A professional applying a facial mask with a brush"
+      }
+    ],
+    "skin-fruit": [
+      {
+        "url": "https://www.lifeberrys.com/img/article/fruit-face-pack-1559067485-lb.jpg",
+        "source": "https://www.lifeberrys.com/beauty/navratri-special-5-fruit-face-packs-for-garba-nights-15650.html",
+        "alt": "Fruit-Infused Facial Treatment"
+      },
+      {
+        "url": "https://images.herzindagi.info/image/2021/Mar/fruits-for-skin.jpg",
+        "source": "https://www.herzindagi.com/hindi/beauty/fruit-clean-up-at-home-for-summer-skin-care-article-172809",
+        "alt": "Fruit-Based Facial Treatment"
+      },
+      {
+        "url": "https://st3.depositphotos.com/1000260/18038/i/450/depositphotos_180389514-stock-photo-facial-mask-from-fresh-fruits.jpg",
+        "source": "https://depositphotos.com/photos/fruit-facial.html",
+        "alt": "Fruit Facial Spa Treatment"
+      }
+    ],
+    "skin-threading": [
+      {
+        "url": "https://cdn1.treatwell.net/images/view/v2.i2219576.w720.h480.xC2FC18CC/",
+        "source": "https://www.treatwell.co.uk/place/hema-beauty-salon/",
+        "alt": "Eyebrow Threading Treatment"
+      },
+      {
+        "url": "https://img.grouponcdn.com/deal/Qj8V9y8cTJm1oEmjus7sow/2e-1500x900/v1/t2001x1212.webp",
+        "source": "https://www.groupon.com/deals/jaz-salon-spa",
+        "alt": "Eyebrow Threading Session at Jaz Salon Spa"
+      }
+    ],
+    "makeup": [
+      {
+        "url": "https://i.pinimg.com/originals/29/7b/30/297b30a758882579516280d92836afba.jpg",
+        "source": "https://www.pinterest.com/pin/makeup-in-2025--10485011673443499/",
+        "alt": "Brown Skin Natural Makeup Look"
+      },
+      {
+        "url": "https://assets.vogue.in/photos/677fa645e46a31d881221988/16%3A9/w_1280%2Cc_limit/472757324_18483830515009229_2039441591360121614_n.jpg",
+        "source": "https://www.vogue.in/content/sonam-kapoor-and-diana-penty-chose-soft-brown-eyeshadow-and-nude-lips-in-the-best-beauty-looks-of-the-week",
+        "alt": "Sonam Kapoor’s Soft Glam Beauty Look"
+      },
+      {
+        "url": "https://cdn0.weddingwire.in/vendor/4198/3_2/960/jpg/dsc03548_15_464198-170901884285284.jpeg",
+        "source": "https://www.weddingwire.in/bridal-makeup-artists/makeup-artist-riddhi-kumar--e464198",
+        "alt": "Elegant Bridal Makeup by Riddhi Kumar"
+      }
+    ],
+    "makeup-natural": [
+      {
+        "url": "https://arazabeauty.com/cdn/shop/files/4_araza_fresh_mineral_cheek_color_shade_blush_6Y4A8738-2_5f9dfcb3-3849-43bc-be1b-93e37e39ec45.jpg?v=1750912607&width=3840",
+        "source": "https://arazabeauty.com/products/fresh-mineral-cheek-color?srsltid=AfmBOorvDqov_zfA6Ip1a3NkiRUHsWerW-kcIkTf3c3pIUD2XSve5Z7X",
+        "alt": "Natural Beauty Portrait"
+      },
+      {
+        "url": "https://i.pinimg.com/736x/98/7c/d1/987cd1204a514f7aaa500ee7c3ab1494--makeup-tutorials-makeup-tips.jpg",
+        "source": "https://br.pinterest.com/pin/574771971180414844/",
+        "alt": "Natural Makeup Portrait"
+      },
+      {
+        "url": "https://www.datocms-assets.com/57271/1723138271-face-mini-facelift-m.jpg?auto=format%2Ccompress&w=1080",
+        "source": "https://www.lampertmd.com/face/mini-facelift/",
+        "alt": "Young Woman Portrait"
+      }
+    ],
+    "makeup-evening": [
+      {
+        "url": "https://makeup.olready.in/storage/uploads/6366718c34dd1.jpg",
+        "source": "https://makeup.olready.in/profile/mansi-makeup-artist-delhi-ncr-olready",
+        "alt": "Elegant Party Look"
+      },
+      {
+        "url": "https://pallavityagi.com/images/portfolio-party.png",
+        "source": "https://pallavityagi.com/",
+        "alt": "Elegant Party Glamour"
+      }
+    ],
+    "makeup-eyes": [
+      {
+        "url": "https://ikrorwxhjqqkjn5p-static.micyjz.com/cloud/lqBpoKnkjmSRklmkpilmjp/false-lashes.jpg",
+        "source": "https://www.beferbeauty.com/sq/",
+        "alt": "False Eyelash Showcase"
+      },
+      {
+        "url": "https://media.superdrug.com/medias/prd-back-mp-00018763-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NzcyODd8aW1hZ2UvanBlZ3xhREJrTDJneE1TODVPVFl5TlRJNU1ETXdNVGMwTDNCeVpDMWlZV05yTFcxd0xUQXdNREU0TnpZelh6WXdNSGcyTURBfDllZmJmYWZmNWEzODc4OWFmYzU5MzRlMmVjZTUzYWQ4ODljNjZlMWNkMmQ1NzBhMDQ0ZWZkOWEyMmU2ODNiY2I",
+        "source": "https://www.superdrug.com/make-up/eye-makeup/false-eyelashes/strip-eyelashes/glisten-cosmetics-annie-false-eyelashes/p/mp-00018763",
+        "alt": "Glisten Cosmetics Annie False Eyelashes Close-Up"
+      },
+      {
+        "url": "https://i.makeup.cy/4/4l/4ldvwve5hhc5.jpg",
+        "source": "https://makeup.cy/en/product/780339/",
+        "alt": "Essence Lash Like A Boss False Eyelashes 02 Limitless"
+      }
+    ],
+    "makeup-draping": [
+      {
+        "url": "https://polkisarees.com/cdn/shop/collections/IMG_2184.jpg?v=1751713771&width=1600",
+        "source": "https://polkisarees.com/collections/sarees-under-2000",
+        "alt": "Woman Adjusting Pink Saree Pleats"
+      },
+      {
+        "url": "https://flairhill.com/image/catalog/Blog/saree-draping-basics-for-beginners-1.jpg",
+        "source": "https://flairhill.com/blog/saree-draping-basics-for-beginners",
+        "alt": "Saree Draping Basics for Beginners"
+      },
+      {
+        "url": "https://tiabhuva.com/cdn/shop/articles/maxresdefault_4e4e4302-b0fe-4e68-a08b-21bf069fae16.jpg?v=1743621762&width=1100",
+        "source": "https://tiabhuva.com/blogs/news/how-to-drape-a-saree-with-wide-pleats",
+        "alt": "Wide Pleat Saree Drape Tutorial"
+      }
+    ],
+    "hair": [
+      {
+        "url": "https://cravve-beauty-hair-salon.myshopify.com/cdn/shop/products/Hair_Spa_1.jpg?v=1494412919",
+        "source": "https://cravve-beauty-hair-salon.myshopify.com/products/hair-spa",
+        "alt": "Hair Spa Treatment Session"
+      },
+      {
+        "url": "https://cdn.wyjatkowyprezent.pl/storage/photos/products/125697/118146.jpg?fit=crop&h=1024&w=1451",
+        "source": "https://www.wyjatkowyprezent.pl/prezent/rytual-head-spa-z-masazem-glowy-torun/",
+        "alt": "Steaming Head Spa Ritual"
+      },
+      {
+        "url": "https://imgix.theurbanlist.com/content/article/KOLORIST.png?auto=format%2Ccompress&ixlib=php-4.1.0&w=1350",
+        "source": "https://www.theurbanlist.com/singapore/a-list/best-head-spas-singapore",
+        "alt": "Serene Steam Head Spa Experience"
+      }
+    ],
+    "hair-cut": [
+      {
+        "url": "https://townsquare.media/site/715/files/2025/09/attachment-rs50478_gettyimages-153043805.jpg?q=75&w=3000",
+        "source": "https://y105fm.com/serenity-couture-new-location-rochester/",
+        "alt": "Salon Haircut Session"
+      },
+      {
+        "url": "https://img2.exportersindia.com/product_images/bc-full/2023/8/12352455/hair-color-service-1691132109-7015215.jpeg",
+        "source": "https://www.exportersindia.com/product-detail/hair-color-service-2414418575.htm",
+        "alt": "Salon Haircut Session"
+      },
+      {
+        "url": "https://i0.wp.com/roxyshairsalon.com/wp-content/uploads/2025/01/fgde-3.png?ssl=1",
+        "source": "https://roxyshairsalon.com/",
+        "alt": "Salon Haircut Session"
+      }
+    ],
+    "hair-blowdry": [
+      {
+        "url": "https://www.eleganceethnic.re/ressources/images/coiffeuse-aide-brosse-cheveux-seche_4056_lg.jpg",
+        "source": "https://www.eleganceethnic.re/coiffure-femmes.php",
+        "alt": "Salon Blow-Dry Session"
+      },
+      {
+        "url": "https://img.grouponcdn.com/metro_draft_service/5YnbKFV31snzaz7YVGAsLa/22-1075x634/v1/c870x524.webp",
+        "source": "https://www.groupon.fr/deals/au-dela-du-miroir-1",
+        "alt": "Salon Blow-Dry Session"
+      }
+    ],
+    "hair-style": [
+      {
+        "url": "https://i.pinimg.com/736x/ba/2f/69/ba2f69c1ea74a2402158a24dae712722.jpg",
+        "source": "https://in.pinterest.com/pin/hairdo-in-2025--19351473394314631/",
+        "alt": "Traditional Low Bun Hairstyle"
+      },
+      {
+        "url": "https://cdn.k4henna.com/media/a0f34dfe/classic-bridal-bun-w.jpg",
+        "source": "https://k4henna.com/hairstyle/blogs/top-10-trending-indian-bridal-hairstyles-2026",
+        "alt": "Classic Floral Bridal Bun"
+      }
+    ],
+    "hair-roots": [
+      {
+        "url": "https://1.bp.blogspot.com/-MCYhA5YQNAI/XoxO3ciek0I/AAAAAAAAZ_k/ZjBXE5sYCy0bXkF71OT1MuQ1LygeaVfFQCLcBGAsYHQ/s1600/tinta-per-capelli-da-fare-a-casa_aglamorouslifestyle.jpg",
+        "source": "https://www.aglamorouslifestyle.com/2020/04/come-tingere-i-capelli-casa-guida-alle.html",
+        "alt": "At‑Home Hair Coloring Application"
+      },
+      {
+        "url": "https://static.hiamag.com/styles/312x462/public/featured/2020/08/12/9605086-580476036.jpg",
+        "source": "https://www.hiamag.com/tags/%D8%B5%D8%A8%D8%BA%D8%A9-%D8%AC%D8%B0%D9%88%D8%B1-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1",
+        "alt": "DIY Hair Root Coloring"
+      },
+      {
+        "url": "https://www.hoyu.co.jp/licolo/uploads/gray_hair_dye_self_1.png",
+        "source": "https://www.hoyu.co.jp/licolo/category/hair-color/001409.html",
+        "alt": "Root-Only Gray Hair Touch-Up"
+      }
+    ],
+    "wax": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/612ccb63db02db59e56d3d4a/20e91ddb-2487-4e02-be1f-758904566ac6/Frau-Waxing-frankfurt.jpg",
+        "source": "https://www.vanitybeauty.de/waxing-in-frankfurt",
+        "alt": "Leg Waxing Treatment"
+      },
+      {
+        "url": "https://irp.cdn-website.com/7ac4844d/dms3rep/multi/shutterstock_2382615239.jpg",
+        "source": "https://www.darlingesthetics.com/waxing-101-how-to-get-irritation-free-smooth-skin-every-time",
+        "alt": "Spa Leg Waxing Treatment"
+      },
+      {
+        "url": "https://waxandbeauty.be/images/hero-epilation.webp",
+        "source": "https://waxandbeauty.be/en/soins/epilation-cire",
+        "alt": "Professional Leg Waxing Session"
+      }
+    ],
+    "wax-arms": [
+      {
+        "url": "https://houseofallurespa.com/wp-content/uploads/2025/01/professional-woman-making-wax-another-woman-arm-min.jpg",
+        "source": "https://houseofallurespa.com/blogs/waxing-abu-dhabi/",
+        "alt": "Arm Waxing Treatment"
+      },
+      {
+        "url": "https://akbpveurkalpkuncswan.supabase.co/storage/v1/object/public/blog-images/1784010369001-gp1nv4ldu8w.png",
+        "source": "https://www.b21india.com/blog",
+        "alt": "Arm Waxing Treatment at B21 Salon"
+      }
+    ],
+    "wax-legs": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/5ede4980579c023873582cb9/1635658387147-2TKBXTY6W87EHR3DVXMM/woman%2Bwaxing%2Bher%2Bleg.jpg",
+        "source": "https://customtanz.com/blog/how-to-avoid-an-orange-spray-tan",
+        "alt": "Leg Waxing Demonstration"
+      },
+      {
+        "url": "https://www.jiomart.com/images/product/original/rvklhjtiec/c-cure-definition-of-quality-plain-non-woven-disposable-waxing-strips-roll-75-meter-120-gsm-for-smooth-waxing-strips-for-women-hair-removal-waxing-roll-for-face-legs-underarms-facial-eyebrow-brown-pack-of-1-product-images-rvklhjtiec-1-202407310107.jpg?im=Resize%3D%281000%2C1000%29",
+        "source": "https://www.jiomart.com/p/fashion/c-cure-definition-of-quality-plain-non-woven-disposable-waxing-strips-roll-75-meter-120-gsm-for-smooth-waxing-strips-for-women-hair-removal-waxing-roll-for-face-legs-underarms-facial-eyebrow-brown-pack-of-1/609624247",
+        "alt": "At-Home Leg Waxing"
+      },
+      {
+        "url": "https://fashionhub.decorexpro.com/images/article/thumb/715-0/2020/07/delaem-depilyaciyu-nog-voskom-9.jpg",
+        "source": "https://fashionhub-hr.decorexpro.com/depilyaciya/voskovaya/nog/",
+        "alt": "At-Home Leg Waxing Demonstration"
+      }
+    ],
+    "wax-underarms": [
+      {
+        "url": "https://purespadirect.com/cdn/shop/articles/female_client_getting_armpit_wax_depilation_in_aesthetic_cosmetology_clinic_15220.jpg?v=1726819436",
+        "source": "https://purespadirect.com/blogs/pure-spa-direct-blog/what-should-a-client-know-before-a-waxing-appointment",
+        "alt": "Underarm Waxing Treatment"
+      },
+      {
+        "url": "https://img.grouponcdn.com/deal/SpMch2TzgkteLcGQYNzuC9/2J-2000x1200/v1/t2001x1212.jpg",
+        "source": "https://www.groupon.com/local/saint-paul/hair-removal",
+        "alt": "Underarm Waxing Treatment"
+      }
+    ],
+    "wax-rollon": [
+      {
+        "url": "https://urbanculture.me/_next/image?q=75&url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fi782vjoc%2Fproduction%2F8a6a1f8011266e4f9ad57be8068fafada9af0d56-1100x707.webp%3Fw%3D1100%26fit%3Dmax%26auto%3Dformat&w=1920",
+        "source": "https://urbanculture.me/blogs/roll-on-wax-complete-guide",
+        "alt": "Roll-On Waxing Application"
+      },
+      {
+        "url": "https://lifestancewax.com/cdn/shop/articles/istockphoto-1126514429-612x612.jpg?v=1714034980&width=612",
+        "source": "https://lifestancewax.com/de/blogs/news/does-baby-powder-help-with-waxing",
+        "alt": "At-Home Roll-On Leg Waxing"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/2007/9717/files/2_b6bccb18-1282-4743-a194-410785564f5d.png?v=1761243542",
+        "source": "https://www.starpilwax.com/es/blogs/news/your-complete-guide-to-roll-on-waxing",
+        "alt": "Roll-On Wax Leg Application"
+      }
+    ],
+    "wax-body": [
+      {
+        "url": "https://static.glossgenius.com/public/service/e1ec1428e12ea487a58ef2bac8f75e9489d448ae/image/512bb81a6853addce2378f42515cdf4e.jpg",
+        "source": "https://amapolawax.glossgenius.com/services",
+        "alt": "Lower Back Waxing Treatment"
+      },
+      {
+        "url": "https://www.vanitasbeautystudio.com/images/back_waxing.png",
+        "source": "https://www.vanitasbeautystudio.com/facial-body-waxing.html",
+        "alt": "Back Wax Treatment at Vanita’s Beauty Studio"
+      }
+    ],
+    "pedicure": [
+      {
+        "url": "/assets/images/services/pedicure.jpg",
+        "alt": "A client receiving a professional pedicure at a nail salon.",
+        "source": "https://www.pexels.com/photo/professional-pedicure-session-at-nail-salon-34930101/"
+      }
+    ],
+    "nails-manicure": [
+      {
+        "url": "https://image.tomonite.com/images/creatives/1df9e6f2-39b9-4baa-a802-c7207fa92e80.png",
+        "source": "https://tomonite.com/articles/6699",
+        "alt": "Salon Manicure Session"
+      },
+      {
+        "url": "https://blog.globalfashion.pro/md/articles/Z49KZ5TE9dv3lFDLqr24UwDw4K3m7V0nb2gG5EX2.jpg",
+        "source": "https://globalfashion.md/en/blog/id1122-client-habits-that-annoy-nail-technicians-take-note-and-stop-doing-them",
+        "alt": "Salon Manicure Session"
+      },
+      {
+        "url": "https://img.championat.com/c/1200x900/news/big/q/j/v-rossii-utverdili-novyj-gost-dlya-manikyura_17726946781541667512.jpg",
+        "source": "https://www.championat.com/lifestyle/news-6381610-v-rossii-utverdili-novyj-gost-dlya-manikyura.html",
+        "alt": "Professional Manicure Session"
+      }
+    ],
+    "nails-pedicure": [
+      {
+        "url": "/assets/images/services/nails-pedicure.jpg",
+        "alt": "A beautician providing a relaxing spa pedicure.",
+        "source": "https://www.pexels.com/photo/pedicure-in-spa-5619449/"
+      }
+    ],
+    "nails-gel": [
+      {
+        "url": "/assets/images/services/nails-gel.jpg",
+        "alt": "A close-up of colorful nail art on a hand.",
+        "source": "https://www.pexels.com/photo/detailed-close-up-of-colorful-nail-art-design-37869420/"
+      }
+    ],
+    "nails-art": [
+      {
+        "url": "https://images.harpersbazaar.co.id/unsafe/0x0/smart/media/body_33eb8a0befb84ed5b4f4a215756212f0.jpg",
+        "source": "https://harpersbazaar.co.id/articles/read/3/2023/18623/25-rekomendasi-desain-kuku-minimalis",
+        "alt": "Minimalist Floral Nail Art"
+      },
+      {
+        "url": "https://st.probeautyspace.com/users/1/channel/1/posts/item/16528/56681-original.webp?t=1748434827%22",
+        "source": "https://www.probeautyspace.com/post/Y_iBNEtu",
+        "alt": "Micro-Dot Floral Manicure"
+      },
+      {
+        "url": "https://laklak.nl/inspiratie/IMG_4728.jpg",
+        "source": "https://laklak.nl/inspiratie.php",
+        "alt": "Nude Pink Floral Nail Art"
+      }
+    ],
+    "bridal-trial": [
+      {
+        "url": "/assets/images/services/bridal-trial.jpg",
+        "alt": "A bride having her makeup done before her wedding.",
+        "source": "https://www.pexels.com/photo/bride-getting-her-makeup-done-for-the-wedding-17499712/"
+      }
+    ],
+    "bridal-engagement": [
+      {
+        "url": "https://image.wedmegood.com/resized/720X/uploads/member/795577/1754679964_YAS_1662.jpg",
+        "source": "https://www.wedmegood.com/profile/Saba-Makeup-Artist-795577",
+        "alt": "Elegant Bridal Portrait"
+      },
+      {
+        "url": "https://media.weddingz.in/images/775d1d9ac6d4d432aa1c4bcf0c4b71fa/ri-5.jpg",
+        "source": "https://weddingz.in/blog/25-simply-stunning-engagement-hairstyles-perfect-for-pre-wedding-ceremonies/",
+        "alt": "Bridal Engagement Look"
+      }
+    ],
+    "bridal-reception": [
+      {
+        "url": "/assets/images/services/bridal-reception.jpg",
+        "alt": "A professional makeup artist applying a reception-ready look.",
+        "source": "https://www.pexels.com/photo/woman-receives-professional-makeup-application-29588093/"
+      }
+    ],
+    "bridal-prep": [
+      {
+        "url": "https://images.pexels.com/photos/8989957/pexels-photo-8989957.jpeg?auto=compress&cs=tinysrgb&w=900",
+        "source": "https://www.pexels.com/photo/a-woman-applying-a-facial-product-8989957/",
+        "alt": "A woman applying face cream as part of her pre-event skincare routine"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6925487/pexels-photo-6925487.jpeg?auto=compress&cs=tinysrgb&w=900",
+        "source": "https://www.pexels.com/photo/a-woman-with-a-skin-care-product-on-her-face-6925487/",
+        "alt": "Beauty portrait of a woman applying skincare cream"
+      }
+    ],
+    "mehndi-arabic": [
+      {
+        "url": "https://i.pinimg.com/1200x/f5/92/a2/f592a2b3e4c093a1558879d4c36d686a.jpg",
+        "source": "https://in.pinterest.com/pin/most-beautiful-arabic-back-hand-mehndi-designs-collections-in-2023--354517801931652282/",
+        "alt": "Arabic-Style Back Hand Mehndi Design"
+      },
+      {
+        "url": "https://www.pngmagic.com/image_small/floral-mehndi-design-for-hands-and-feet_GZ6D.webp",
+        "source": "https://www.pngmagic.com/130/modern-mehndi-design-for-young-women.htm",
+        "alt": "Floral Henna Hand Art"
+      },
+      {
+        "url": "https://www.stylethatmatters.com/storage/uploads/arabic%20mehndi%20designs%2010_1720520429.jpg",
+        "source": "https://hub.stylethatmatters.com/arabic-mehendi-designs/",
+        "alt": "Elegant Vine Arabic Mehndi Design"
+      }
+    ],
+    "mehndi-mandala": [
+      {
+        "url": "https://i.pinimg.com/474x/4c/79/bb/4c79bbc977c62cc2f7ed945867064cad.jpg",
+        "source": "https://www.pinterest.com/pin/211174968060762/",
+        "alt": "Simple Palm Mehndi Design"
+      },
+      {
+        "url": "https://thecrazytales.com/h-upload/2023/03/21/727688-dot-and-lines.jpg",
+        "source": "https://thecrazytales.com/wedding/mehndi-design/simple-and-easy-mehndi-design-in-2023-898016",
+        "alt": "Simple Mandala Mehndi Design"
+      }
+    ],
+    "mehndi-traditional": [
+      {
+        "url": "https://i.pinimg.com/736x/7c/69/cb/7c69cbaeaf304679b7b7ba2329c05c45.jpg",
+        "source": "https://www.pinterest.com/pin/bridal-henna-love-the-paisleyesque-design-in-the-middle--327848047860302624/",
+        "alt": "Intricate Bridal Mehndi Design"
+      },
+      {
+        "url": "https://cdn.k4henna.com/media/5d0a8eb7/full-hand-paisley-me.jpg",
+        "source": "https://k4henna.com/henna/blogs/arabic-minimal-heavy-styles-mehndi-design",
+        "alt": "Full-Hand Paisley Mehndi Design"
+      }
+    ],
+    "mehndi-bridal": [
+      {
+        "url": "https://www.bookeventz.com/blog/wp-content/uploads/Bridal-Mehendi-design.jpeg",
+        "source": "https://www.bookeventz.com/blog/elegant-mehndi-designs",
+        "alt": "Bridal Mehndi Artistry"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0412/0002/5751/files/pincase202504304030_800x800.jpg?v=1746019591+",
+        "source": "https://www.kanchanfashion.com/blogs/best-ethnic-dresses-for-women/top-250-bridal-mehndi-designs-intricate-patterns-for-hands-and-feet-1",
+        "alt": "Intricate Bridal Mehndi on Hands and Arms"
+      },
+      {
+        "url": "https://i0.wp.com/blog.shaadishop.co/wp-content/uploads/2015/06/664880_298857403560385_1087110807_o.jpg?fit=717%2C960&ssl=1",
+        "source": "https://blog.shaadishop.co/2015/12/21/how-long-does-mehndi-take-indian-wedding/",
+        "alt": "Bridal Mehndi Artistry"
+      }
+    ],
+    "facial-and-skincare": [
+      {
+        "url": "/assets/images/services/facial-and-skincare.jpg",
+        "alt": "A woman receiving a soothing facial treatment at a spa.",
+        "source": "https://www.pexels.com/photo/woman-cleaning-face-with-mask-in-spa-center-5240806/"
+      }
+    ],
+    "skin-cleanup": [
+      {
+        "url": "/assets/images/services/skin-cleanup.jpg",
+        "alt": "A beauty professional giving a woman a facial treatment.",
+        "source": "https://www.pexels.com/photo/woman-getting-a-facial-treatment-5128223/"
+      }
+    ],
+    "airbrush-makeup": [
+      {
+        "url": "/assets/images/services/airbrush-makeup.jpg",
+        "alt": "A makeup artist applying a smooth professional makeup look.",
+        "source": "https://www.pexels.com/photo/professional-makeup-application-in-a-studio-setting-32117490/"
+      }
+    ],
+    "normal-basic-makeup": [
+      {
+        "url": "/assets/images/services/normal-basic-makeup.jpg",
+        "alt": "A makeup artist applying a natural everyday makeup look.",
+        "source": "https://www.pexels.com/photo/a-woman-applying-makeup-8031804/"
+      }
+    ],
+    "touch-up-makeup": [
+      {
+        "url": "/assets/images/services/touch-up-makeup.jpg",
+        "alt": "A makeup artist touching up a client’s look.",
+        "source": "https://www.pexels.com/photo/an-artist-applying-make-up-on-a-client-s-face-7446910/"
+      }
+    ],
+    "party-makeup": [
+      {
+        "url": "/assets/images/services/party-makeup.jpg",
+        "alt": "A woman receiving professional party makeup.",
+        "source": "https://www.pexels.com/photo/woman-getting-her-makeup-done-7446911/"
+      }
+    ],
+    "eye-makeup": [
+      {
+        "url": "/assets/images/services/eye-makeup.jpg",
+        "alt": "A makeup artist applying detailed eye makeup.",
+        "source": "https://www.pexels.com/photo/make-up-artist-applying-make-up-to-her-client-8558242/"
+      }
+    ],
+    "saree-draping": [
+      {
+        "url": "/assets/images/services/saree-draping.jpg",
+        "alt": "Traditional Indian wedding attire and henna details.",
+        "source": "https://www.pexels.com/photo/traditional-indian-wedding-ritual-with-henna-designs-33180322/"
+      }
+    ],
+    "hairstyling": [
+      {
+        "url": "/assets/images/services/hairstyling.jpg",
+        "alt": "An elegant bridal updo being prepared at a salon.",
+        "source": "https://www.pexels.com/photo/bride-getting-ready-with-elegant-hairdo-37472879/"
+      }
+    ],
+    "bridal": [
+      {
+        "url": "/assets/images/services/bridal.jpg",
+        "alt": "A bride getting her makeup and hair prepared for her wedding.",
+        "source": "https://www.pexels.com/photo/bride-being-prepared-by-make-up-artists-14484717/"
+      }
+    ],
+    "bridal-makeup": [
+      {
+        "url": "/assets/images/services/bridal-makeup.jpg",
+        "alt": "An Indian bride wearing traditional jewelry and bridal makeup.",
+        "source": "https://www.pexels.com/photo/indian-bride-makeup-10954271/"
+      }
+    ],
+    "hd-bridal-makeup": [
+      {
+        "url": "/assets/images/services/hd-bridal-makeup.jpg",
+        "alt": "A bride in traditional clothing with detailed bridal makeup.",
+        "source": "https://www.pexels.com/photo/portrait-of-bride-in-traditional-clothing-and-with-henna-tattoos-20736188/"
+      }
+    ],
+    "engagement-makeup": [
+      {
+        "url": "/assets/images/services/engagement-makeup.jpg",
+        "alt": "A woman getting a polished makeup look for a celebration.",
+        "source": "https://www.pexels.com/photo/a-woman-with-brown-hair-getting-her-makeup-done-7035185/"
+      }
+    ],
+    "reception-makeup": [
+      {
+        "url": "/assets/images/services/reception-makeup.jpg",
+        "alt": "A makeup artist finishing a look with lipstick.",
+        "source": "https://www.pexels.com/photo/a-makeup-artist-applying-lipstick-on-a-woman-s-lips-6609933/"
+      }
+    ],
+    "pre-bridal-services": [
+      {
+        "url": "/assets/images/services/pre-bridal-services.jpg",
+        "alt": "A woman enjoying a skincare mask during a pre-bridal routine.",
+        "source": "https://www.pexels.com/photo/portrait-photo-of-woman-wearing-facial-mask-4672629/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Airbrush makeup service photo placeholder</title>
+  <rect width="800" height="600" fill="#f8f3ef"/>
+  <circle cx="400" cy="250" r="185" fill="#c58a9a" opacity=".16"/>
+  <circle cx="400" cy="250" r="138" fill="#fffaf6"/>
+  <path d="M336 300c8-74 41-122 80-122s72 48 80 122c-21 30-48 46-80 46s-59-16-80-46Z" fill="#c58a9a" opacity=".72"/>
+  <path d="M350 252c13-37 33-56 66-56s53 19 66 56M374 265h3m46 0h3M383 292q17 13 34 0" fill="none" stroke="#684b53" stroke-width="7" stroke-linecap="round"/>
+  <path d="M275 163l9 20 20 9-20 9-9 20-9-20-20-9 20-9 9-20Zm251 26 6 14 14 6-14 6-6 14-6-14-14-6 14-6 6-14Z" fill="#c58a9a"/>
+  <text x="400" y="465" text-anchor="middle" fill="#513b43" font-family="Georgia,serif" font-size="31">Airbrush makeup</text>
+  <text x="400" y="510" text-anchor="middle" fill="#856f76" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">ADD YOUR SERVICE PHOTO</text>
+</svg>
