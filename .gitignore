@@ -15,3 +15,6 @@ test-results/
 
 # Regenerable application build
 dist/
+
+# Local editor configuration
+.vscode/

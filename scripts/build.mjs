@@ -1,7 +1,7 @@
 import {mkdir,copyFile,writeFile,readdir,readFile,unlink} from 'node:fs/promises';
 await mkdir('dist',{recursive:true});
 for(const file of ['beauty-home.js','beauty-menu.json'])await copyFile(file,`dist/${file}`);
-for(const file of ['index.html','style.css','marketplace.css','marketplace.js','legacy-preview.html','app.js','admin.html','admin.js','server.mjs','marketplace.mjs','payment-service.mjs','payments.mjs','owner-auth.mjs','account-recovery.mjs','geography.mjs','tracking.mjs','routing.mjs','notifications.mjs','package.json','.env.example','README.md','DEPLOYMENT.md','IMPLEMENTATION.md'])await copyFile(file,`dist/${file}`);
+for(const file of ['index.html','style.css','marketplace.css','marketplace.js','legacy-preview.html','app.js','admin.html','admin.js','server.mjs','marketplace.mjs','payment-service.mjs','payments.mjs','owner-auth.mjs','account-recovery.mjs','geography.mjs','tracking.mjs','routing.mjs','notifications.mjs','package.json','.env.example','README.md','DEPLOYMENT.md'])await copyFile(file,`dist/${file}`);
 await mkdir('dist/assets',{recursive:true});
 for(const file of ['beauty-ritual.svg','favicon.svg','women-club-mark.svg'])await copyFile(`assets/${file}`,`dist/assets/${file}`);
 await mkdir('dist/assets/images/services',{recursive:true});
