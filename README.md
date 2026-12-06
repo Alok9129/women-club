@@ -60,6 +60,10 @@ npm run build
 
 Tests use the Node.js built-in test runner and cover authentication, permissions, matching, pricing, concurrent booking acceptance, cancellation, recovery and payment boundaries. The build packages the Node application into `dist/`.
 
+`npm run check` checks JavaScript syntax in the application, scripts and tests; it is not a linter. JavaScript uses two-space indentation, single quotes and semicolons. No formatter or third-party runtime dependency is required to run the project.
+
+Keep source files at the project root, maintenance tools in `scripts/`, and automated checks in `tests/`. The build copies all retained assets, including those used by the legacy preview. Edit source files rather than the generated `dist/` copies.
+
 ## Current scope
 
 Online payments, road maps/routing, SMS and WhatsApp are not connected. Email recovery requires configuration. Travel calculations use distance estimates; notifications are available in-app. Services requiring online advance payment remain unavailable without a gateway.
